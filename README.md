@@ -14,8 +14,8 @@ This approach draws on skills I developed through poker: **observe repeated beha
 - [2. Establish a starting value](#2-establish-a-starting-value)
 - [3. Read opponents and manage information](#3-read-opponents-and-manage-information)
 - [4. Place a quote that can attract both sides](#4-place-a-quote-that-can-attract-both-sides)
-- [5. Eample game 1: persistent differences in valuations](#5-game-one-persistent-differences-in-valuations)
-- [6. Eample game 2: a mistake, an adjustment, and a final short](#6-game-two-a-mistake-an-adjustment-and-a-final-short)
+- [5. Game 1: persistent differences in valuations](#5-game-1-persistent-differences-in-valuations)
+- [6. Game 2: a mistake, an adjustment, and a final short](#6-game-2-a-mistake-an-adjustment-and-a-final-short)
 - [7. Final take away](#7-what-i-take-from-these-games)
 
 ## 1. Settings and the constraint that creates opportunities
@@ -120,7 +120,7 @@ My early quotes mainly reflect opponents' trading preferences and my inventory, 
 
 Buying from A with the intention of reselling **does not directly reveal** whether my cards are strong or weak. This helps preserve my private information while I trade between opponents' valuations.
 
-My hand still matters if I cannot trade out. In the final round, with fewer opportunities to close a position, I use it more directly to decide whether to finish long or short or flat.
+My hand still matters if I cannot trade out. In the final round, with fewer opportunities to close a position, I use it more directly to decide whether to finish long, short or flat.
 
 ## 4. Place a quote that can attract both sides
 
@@ -151,7 +151,7 @@ The screenshots display the newest activity at the top. **Read each round from b
 #### Round 1
 
 1. **Bot 3 quotes 94/114. I buy at 114.** This is far below my starting reference. I expect other players may offer a higher bid, although I have not secured an exit yet.
-2. **I quote 410/430.** I usually start a quote around neutral reference, however, Bot 3's low quote suggests negative private information, and I also want to limit inventory since I'm already long. I adjust my quote lower to manage risk, and both side got filled.
+2. **I quote 410/430.** I usually start a quote around neutral reference, however, Bot 3's low quote suggests negative private information, and I also want to limit inventory since I'm already long. I adjust my quote lower to manage risk, and both sides filled.
 3. **Bot 1 quotes 526/546. I sell at 526.** I return to flat. Including my two-sided quote, the round earns 432.
 4. **Bot 2 quotes 420/440. I pass** because the quote is close to my valuation. Bot 1 buys and Bot 3 sells. This further separates the apparent high buyer from the low seller.
 
@@ -179,7 +179,7 @@ A six is revealed. The chronological sequence is:
 1. **I quote 540/560.** Bot 1 buys at 560 and Bot 3 sells at 540. The two fills earn 20 and leave me flat.
 2. **Bot 3 quotes 243/263. I buy at 263.** My position becomes +1.
 3. **Bot 2 quotes 510/530. I sell at 510.** This completes a profitable round trip and returns me to flat.
-4. **Bot 1 quotes 635/655. I sell at 635 because I see persistent patteren from Bot 3.** I sense I can easily buy back from Bot3 in the next round. Even in the worst case an red Ace reveal, it lifts up Bot 3's quote to around 360, I still have a decent margin to earn.
+4. **Bot 1 quotes 635/655. I sell at 635.** Bot 3 has consistently quoted much lower, so I expect an opportunity to buy back next round. Even if a red ace appears, applying the simple card-value adjustment to Bot 3's current ask puts it around 361—still well below my selling price. This leaves a substantial margin, provided Bot 3 continues quoting in a similar way.
 
 That last trade matters: this round does **not** finish flat. It leaves settlement exposure and a need to consider buying back in the next round.
 
