@@ -284,9 +284,9 @@ The final table value is **620**. The last sale at 674 therefore earns **54** on
 
 For any final inventory, the accounting is:
 
-$$
+
 **Final P&L = Net cash flow + Final inventory × Settlement value**
-$$
+
 
 Here:
 
